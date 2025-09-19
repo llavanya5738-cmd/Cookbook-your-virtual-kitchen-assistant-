@@ -1,1 +1,1 @@
-# Cookbook-your-virtual-kitchen-assistant-
+your personal fitness companion.git
